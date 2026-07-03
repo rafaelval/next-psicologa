@@ -1,0 +1,27 @@
+{
+  "name": "Ana Belén Medialdea - Psicóloga Especialista en Terapia Breve",
+  "short_name": "Terapia Breve Ana",
+  "description": "Psicóloga sanitaria experta en terapia breve estratégica. Más de 12 años de experiencia. Sesiones prácticas, confidenciales y centradas en resultados medibles.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#10243b",
+  "background_color": "#f7f9fb",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    }
+  ],
+  "categories": ["health", "medical"],
+  "screenshots": [
+    {
+      "src": "/og-image.png",
+      "sizes": "1200x630",
+      "type": "image/png",
+      "form_factor": "wide"
+    }
+  ]
+}

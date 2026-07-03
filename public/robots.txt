@@ -1,0 +1,26 @@
+# Robots.txt para Ana Belén Medialdea - Psicóloga
+
+User-agent: *
+Allow: /
+Disallow: /.next/
+Disallow: /api/
+Disallow: *?*sort=
+Crawl-delay: 1
+
+# Buscadores específicos
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Bloquear bots no deseados
+User-agent: AhrefsBot
+User-agent: SemrushBot
+User-agent: DotBot
+Disallow: /
+
+# Sitemap
+Sitemap: https://anabelenmedialdea.es/sitemap.xml
